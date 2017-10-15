@@ -34,7 +34,7 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 
 * [Two-Dimensional Vectors](missing)
 
-* [Lists](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/InitializerLists)
+* [Lists](missing)
  
 * [Maps](missing)
  
@@ -98,6 +98,56 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 
 * [Nested Template Classes](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/NestedTemplateClasses)
 
-* 
+* [A Ring Buffer Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/RingBuffer)
 
+* [Making Classes Iterable](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/IterableClasses)
 
+* [Initialization in C++ 98](missing)
+
+* [Initialization in C++ 11](missing)
+
+* [Initializer Lists](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/InitializerLists)
+
+* [Object Initialization, Default and Delete](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ObjectInitialization)
+
+* [Introducing Lambda Expressions](missing)
+
+* [Lambda Parameters and Return Types](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/LambdaParametersAndReturnTypes)
+
+* [Lambda Capture Expressions](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/LambdaCaptureExpressions)
+
+* [Capturing this With Lambdas](missing)
+
+* [The Standard Function Type](missing)
+
+* [Mutable Lambdas](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/MutableLambdas)
+
+* [Delegating Constructors](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/DelegatingConctructors)
+
+* [Elision and Optimization.avi](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ElisionandOptimization)
+
+* [Constructors and Memory](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ConstructorsandMemory)
+
+* [Rvalues and LValues](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/lValuesandrValues)
+
+* [LValue References](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/LValueReferences)
+
+* [Rvalue References](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/RvalueReferences)
+
+* [Move Constructors](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/MoveConstructors)
+
+* [ Move Assignment Operators](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/MoveAssignmentOperators)
+
+* [Static Casts](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/StaticCast)
+
+* [Dynamic Cast](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/DynamicCasts)
+
+* [Reinterpret Cast](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ReinterpretCast)
+
+* [Perfect Forwarding](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/PerfectForwarding)
+
+* [Bind](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/Bind)
+
+* [Unique Pointers](missing)
+
+* [Shared Pointers](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/SharedPointers)
