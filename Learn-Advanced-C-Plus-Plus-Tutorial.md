@@ -151,3 +151,75 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 * [Unique Pointers](missing)
 
 * [Shared Pointers](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/SharedPointers)
+
+### About GUI Programming in C++
+
+* [GUI Programming Overview](missing)
+
+### A Project: Drawing Fractal Images
+
+* [Fractal Creator - Hello World](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/FractalCreatorHelloWorld)
+
+* [Bitmap File Headers](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/BitmapFileHeaders)
+
+* [Bitmap Info Headers](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/BitmapInfoHeaders)
+
+* [A Bitmap Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ABitmapClass)
+
+* [Bitmap Memory](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/BitmapMemory)
+
+* [Bitmap Header Values](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/BitmapHeaderValues)
+
+* [Writing a Bitmap](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/WritingABitmap)
+
+* [Setting Bitmap Pixels](missing)
+
+* [Scaling](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/Scaling)
+
+* [A Mandelbrot Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/AMandelbrotClass)
+
+* [The Fractal Algorithm](missing)
+
+* [Improving the Image](missing)
+
+* [The Colour Histogram](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ColourHistograms)
+
+* [Validating the Histogram](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ValidatingtheHistogram)
+
+* [Eliminating Max Iterations](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/EliminatingMaxIterations)
+
+* [Storing the Iterations](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/StoringIterations)
+
+* [Using the Histogram](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/UsingtheHistogram)
+ 
+* [Colour Transforms](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ColorTransforms)
+
+* [A Zoom Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/AZoomClass)
+
+* [The Zoom List Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/TheZoomList)
+
+* [Centering and Scaling](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/CenteringandScaling)
+
+* [Applying the Zoom](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ApplyingtheZoom)
+
+* [Zooming In](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ZoomingIn)
+
+* [Reorganising Main](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ReorganisingMain)
+
+* [Implementing FractalCreator](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ImplementingFractalCreator)
+
+* [An RGB Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/AnRGBClass)
+
+* [Using the RGB Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/UsingtheRGBClass)
+
+* [Specifying Color Ranges](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/SpecifyingColorRanges)
+
+* [Calculating Range Totals](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/CalculatingRangeTotals)
+
+* [Checking the Range Totals](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/CheckingtheRangeTotals) 
+
+* [Getting the Pixel Range (updated)](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/GettingPixelRanges)
+
+* [Range-Based Coloring](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/RangeBasedColoring)
+
+* [More Exercises](missing)
