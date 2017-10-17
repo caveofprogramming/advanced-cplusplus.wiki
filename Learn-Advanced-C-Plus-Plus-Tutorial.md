@@ -32,15 +32,15 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
  
 * [Vectors and Memory](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/VectorsAndMemory)
 
-* [Two-Dimensional Vectors](missing)
+* Two-Dimensional Vectors
 
-* [Lists](missing)
+* Lists
  
-* [Maps](missing)
+* Maps
  
-* [Custom Objects as Map Values](missing)
+* Custom Objects as Map Values
  
-* [Custom Objects as Map Keys](missing)
+* Custom Objects as Map Keys
 
 * [Multimaps](miss)
 
@@ -62,15 +62,15 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 
 * [Overloading Plus](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/OverloadingPlus)
 
-* [Overloading Equality Test](missing)
+* Overloading Equality Test
 
 * [Overloading the Dereference Operator](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/OverloadingtheDereferenceOperator) 
 
 ### Template Classes and Functions
 
-* [Templates - An Important Note](missing)
+* Templates - An Important Note
 
-* [Template Classes](missing)
+* Template Classes
 
 * [Template Functions](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/TemplateFunctions1)
 
@@ -102,23 +102,23 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 
 * [Making Classes Iterable](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/IterableClasses)
 
-* [Initialization in C++ 98](missing)
+* Initialization in C++ 98
 
-* [Initialization in C++ 11](missing)
+* Initialization in C++ 11
 
 * [Initializer Lists](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/InitializerLists)
 
 * [Object Initialization, Default and Delete](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ObjectInitialization)
 
-* [Introducing Lambda Expressions](missing)
+* Introducing Lambda Expressions
 
 * [Lambda Parameters and Return Types](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/LambdaParametersAndReturnTypes)
 
 * [Lambda Capture Expressions](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/LambdaCaptureExpressions)
 
-* [Capturing this With Lambdas](missing)
+* Capturing this With Lambdas
 
-* [The Standard Function Type](missing)
+* The Standard Function Type
 
 * [Mutable Lambdas](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/MutableLambdas)
 
@@ -148,13 +148,13 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 
 * [Bind](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/Bind)
 
-* [Unique Pointers](missing)
+* Unique Pointers
 
 * [Shared Pointers](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/SharedPointers)
 
 ### About GUI Programming in C++
 
-* [GUI Programming Overview](missing)
+* GUI Programming Overview
 
 ### A Project: Drawing Fractal Images
 
@@ -172,15 +172,15 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 
 * [Writing a Bitmap](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/WritingABitmap)
 
-* [Setting Bitmap Pixels](missing)
+* Setting Bitmap Pixels
 
 * [Scaling](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/Scaling)
 
 * [A Mandelbrot Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/AMandelbrotClass)
 
-* [The Fractal Algorithm](missing)
+* The Fractal Algorithm
 
-* [Improving the Image](missing)
+* Improving the Image
 
 * [The Colour Histogram](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ColourHistograms)
 
@@ -222,4 +222,4 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 
 * [Range-Based Coloring](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/RangeBasedColoring)
 
-* [More Exercises](missing)
+* More Exercises
