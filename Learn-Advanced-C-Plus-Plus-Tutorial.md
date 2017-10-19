@@ -233,3 +233,7 @@ This page contains links to the source code of the projects, in lecture order.
 * [Range-Based Coloring](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/RangeBasedColoring)
 
 * More Exercises
+
+### Bonus Videos
+
+* [Multiple Inheritance](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/MultipleInheritance)
