@@ -72,7 +72,7 @@ This page contains links to the source code of the projects, in lecture order.
 
 * [Overloading Plus](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/OverloadingPlus)
 
-* Overloading Equality Test
+* [Overloading Equality Test](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/OverloadingComparisonOperators)
 
 * [Overloading the Dereference Operator](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/OverloadingtheDereferenceOperator) 
 
