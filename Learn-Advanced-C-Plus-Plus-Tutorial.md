@@ -58,7 +58,7 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
  
 * [Printing - Overloading Left Bit Shift](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/OverloadingtheLeftBitShiftOperator)
 
-[Overview of Complex Numbers PDF](Complex Numbers Overview.pdf)
+*  [Overview of Complex Numbers PDF](https://github.com/caveofprogramming/advanced-cplusplus/blob/master/Complex%20Numbers%20Overview.pdf)
 
 * [A Complex Number Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/AComplexNumberClass)
 
