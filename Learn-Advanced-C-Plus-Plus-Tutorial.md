@@ -120,7 +120,7 @@ This page contains links to the source code of the projects, in lecture order.
 
 * [Object Initialization, Default and Delete](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ObjectInitialization)
 
-* Introducing Lambda Expressions
+* [Introducing Lambda Expressions](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/LambdaExpressions)
 
 * [Lambda Parameters and Return Types](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/LambdaParametersAndReturnTypes)
 
