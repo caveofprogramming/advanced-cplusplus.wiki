@@ -2,7 +2,7 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 
 This page contains links to the source code of the projects, in lecture order.
 
-## Additional Resources
+#### Additional Resources
 
 *  [Overview of Complex Numbers PDF](https://github.com/caveofprogramming/advanced-cplusplus/blob/master/Complex%20Numbers%20Overview.pdf)
 
