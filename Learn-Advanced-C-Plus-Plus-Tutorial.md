@@ -128,7 +128,7 @@ This page contains links to the source code of the projects, in lecture order.
 
 * Capturing this With Lambdas
 
-* The Standard Function Type
+* [The Standard Function Type](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/FunctionalTypes)
 
 * [Mutable Lambdas](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/MutableLambdas)
 
