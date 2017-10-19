@@ -80,7 +80,7 @@ This page contains links to the source code of the projects, in lecture order.
 
 * Templates - An Important Note
 
-* Template Classes
+* [Template Classes](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/TemplateClasses)
 
 * [Template Functions](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/TemplateFunctions1)
 
