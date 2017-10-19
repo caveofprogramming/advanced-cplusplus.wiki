@@ -148,7 +148,7 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
 
 * [Bind](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/Bind)
 
-* Unique Pointers
+* [Unique Pointers](https://github.com/caveofprogramming/advanced-cplusplus/blob/master/AutoPointers)
 
 * [Shared Pointers](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/SharedPointers)
 
