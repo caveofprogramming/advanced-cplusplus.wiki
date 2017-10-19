@@ -104,7 +104,7 @@ This page contains links to the source code of the projects, in lecture order.
 
 * [The Auto Keyword](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/TheAutoKeyword)
 
-* [Range-Based Loops](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/RangeBasedColoring)
+* [Range-Based Loops](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/EnhancedForLoop)
 
 * [Nested Template Classes](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/NestedTemplateClasses)
 
