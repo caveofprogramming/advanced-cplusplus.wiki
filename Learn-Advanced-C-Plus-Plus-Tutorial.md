@@ -190,7 +190,7 @@ This page contains links to the source code of the projects, in lecture order.
 
 * The Fractal Algorithm
 
-* Improving the Image
+* [Improving the Image](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ImprovingtheBasicFractal)
 
 * [The Colour Histogram](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ColourHistograms)
 
