@@ -24,7 +24,7 @@ Welcome to the Cave of Programming Advanced C++ Tutorial GitHub Wiki Page!
  
 * [Structs and Padding](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/StructPadding)
 
-* [Reading and Writing Binary Files](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ReadingandWritingBinaryFiles)
+* [Reading and Writing Binary Files](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/BinaryFiles)
  
 ### The Standard Template Library
 
