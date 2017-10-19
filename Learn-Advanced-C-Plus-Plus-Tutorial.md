@@ -182,7 +182,7 @@ This page contains links to the source code of the projects, in lecture order.
 
 * [Writing a Bitmap](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/WritingABitmap)
 
-* Setting Bitmap Pixels
+* [Setting Bitmap Pixels](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/SettingPixels)
 
 * [Scaling](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/Scaling)
 
