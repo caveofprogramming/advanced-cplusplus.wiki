@@ -42,15 +42,15 @@ This page contains links to the source code of the projects, in lecture order.
  
 * [Vectors and Memory](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/VectorsAndMemory)
 
-* Two-Dimensional Vectors
+* [Two-Dimensional Vectors](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/TwoDimensionalVectors)
 
-* Lists
+* [Lists](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/Lists)
  
-* Maps
+* [Maps](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/Maps)
  
-* Custom Objects as Map Values
+* [Custom Objects as Map Values](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/CustomObjectsAsMapValues)
  
-* Custom Objects as Map Keys
+* [Custom Objects as Map Keys](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/CustomObjectsAsMapKeys)
 
 * [Multimaps](miss)
 
