@@ -1,6 +1,6 @@
 # Welcome to the Cave of Programming Advanced C++ Video Course Wiki!
 
-![Advanced C++ 11](https://www.caveofprogramming.com/images/logo_advanced_cplusplus_github.png)
+[<img src="https://www.caveofprogramming.com/images/logo_advanced_cplusplus_github.png">](http://courses.caveofprogramming.com/p/learn-c-tutorial/)
 
 ## You can find all source code for this course here: [here](https://github.com/caveofprogramming/advanced-cplusplus/wiki/Learn-Advanced-C-Plus-Plus-Tutorial)
 
