@@ -1,8 +1,12 @@
-# Welcome to the Cave of Programming Advanced C++ Course Wiki!
+# Welcome to the Cave of Programming Advanced C++ Video Course Wiki!
 
 ![Advanced C++ 11](https://www.caveofprogramming.com/images/logo_advanced_cplusplus_github.png)
 
 ## You can find all source code for this course here: [here](https://github.com/caveofprogramming/advanced-cplusplus/wiki/Learn-Advanced-C-Plus-Plus-Tutorial)
+
+---
+If you want to buy or preview the video course, you can find it [here on Udemy.com](https://www.udemy.com/learn-advanced-c-programming/?couponCode=GITHUB)
+---
 
 Thanks to Paul T. for adding CMake.
 
