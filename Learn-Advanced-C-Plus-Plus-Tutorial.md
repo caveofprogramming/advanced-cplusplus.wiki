@@ -126,7 +126,7 @@ This page contains links to the source code of the projects, in lecture order.
 
 * [Lambda Capture Expressions](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/LambdaCaptureExpressions)
 
-* Capturing this With Lambdas
+* [Capturing this With Lambdas](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/CapturingThisWithLambdas)
 
 * [The Standard Function Type](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/FunctionalTypes)
 
