@@ -9,6 +9,7 @@
 If you want to buy or preview the video course, you can find it [here on Udemy.com](https://www.udemy.com/learn-advanced-c-programming/?couponCode=GITHUB)
 
 Or [here on CaveofProgramming.com](http://courses.caveofprogramming.com/p/learn-c-tutorial/)
+
 ---
 
 Thanks to Paul T. for adding CMake.
