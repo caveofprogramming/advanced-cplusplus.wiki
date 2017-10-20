@@ -112,9 +112,9 @@ This page contains links to the source code of the projects, in lecture order.
 
 * [Making Classes Iterable](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/IterableClasses)
 
-* Initialization in C++ 98
+* [Initialization in C++ 98](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/InitializationInC98)
 
-* Initialization in C++ 11
+* [Initialization in C++ 11](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/InitializationInC11)
 
 * [Initializer Lists](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/InitializerLists)
 
@@ -188,7 +188,7 @@ This page contains links to the source code of the projects, in lecture order.
 
 * [A Mandelbrot Class](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/AMandelbrotClass)
 
-* The Fractal Algorithm
+* [The Fractal Algorithm](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/TheFractalAlgorithm)
 
 * [Improving the Image](https://github.com/caveofprogramming/advanced-cplusplus/tree/master/ImprovingtheBasicFractal)
 
